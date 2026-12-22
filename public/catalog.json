@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "title": "브리핑 공동 주제",
+  "contact": "https://github.com/hongsapps606/briefing-topics/issues",
+  "topics": [
+    {
+      "id": "seoul-welfare",
+      "name": "놓치기 쉬운 서울 생활 지원",
+      "author": "브리핑",
+      "category": "생활",
+      "description": "서울시가 새로 신청을 받는 생활 지원 사업의 대상과 마감일을 살펴봅니다.",
+      "criteria": "서울시와 자치구가 새로 공고한 생활 지원 사업 중 신청 기간이 남은 것만 골라 주세요. 거주지와 연령 등 자격 조건, 신청 마감일, 공식 신청처를 적어 주세요. 모집이 끝난 사업과 단순 행사 후기는 제외해 주세요.",
+      "days": 7,
+      "publisher": "내 손안에 서울 · 복지",
+      "feedUrl": "https://mediahub.seoul.go.kr/news/rss/07"
+    },
+    {
+      "id": "teams-ai",
+      "name": "개발팀의 AI 실험 노트",
+      "author": "브리핑",
+      "category": "기술",
+      "description": "실제 팀이 개발 과정에 AI를 도입해 본 경험과 측정 결과를 모읍니다.",
+      "criteria": "개발팀이 직접 공개한 AI 도입 사례를 찾아 주세요. 어떤 작업에 적용했는지, 결과를 어떻게 측정했는지, 사람이 검토해야 했던 부분은 무엇인지 구분해 주세요. 사용해 보지 않은 도구의 소개와 홍보 문구는 빼 주세요.",
+      "days": 7,
+      "publisher": "LY Corporation Tech Blog · 한국어",
+      "feedUrl": "https://techblog.lycorp.co.jp/ko/feed/index.xml"
+    },
+    {
+      "id": "korean-science",
+      "name": "국내 연구실의 새 발견",
+      "author": "브리핑",
+      "category": "과학",
+      "description": "국내 과학 연구 성과가 어디까지 검증됐는지 짚어 봅니다.",
+      "criteria": "국내 대학과 공공 연구기관의 새 연구 성과를 원논문이나 기관 발표와 대조해 알려 주세요. 관찰한 사실과 연구진의 해석, 아직 확인할 점을 나누고 실제 상용화 여부를 명시해 주세요. 행사 예고와 인사 소식은 제외해 주세요.",
+      "days": 1,
+      "publisher": "전자신문 · 과학",
+      "feedUrl": "https://rss.etnews.com/20.xml"
+    },
+    {
+      "id": "weekend-stage",
+      "name": "이번 주말 작은 무대",
+      "author": "브리핑",
+      "category": "문화",
+      "description": "예약할 수 있는 소규모 공연을 날짜와 입장료로 비교합니다.",
+      "criteria": "서울의 공공 공연장과 지역 문화재단이 새로 공지한 공연 중 이번 주말 관람할 수 있고 입장료가 2만 원 이하인 것만 골라 주세요. 날짜, 장소, 관람 연령과 예약 방법을 알려 주세요. 매진된 공연은 빼 주세요.",
+      "days": 7
+    },
+    {
+      "id": "seoul-environment",
+      "name": "서울에서 실천하는 자원 순환",
+      "author": "브리핑",
+      "category": "환경",
+      "description": "분리배출 방법과 동네 수거 거점의 변화를 확인합니다.",
+      "criteria": "서울시와 자치구의 자원 순환 안내에서 새로 바뀐 분리배출 기준, 수거함 위치, 수거 가능 품목과 운영 시간을 찾아 주세요. 적용 지역과 시작일을 구분하고 이미 끝난 캠페인은 제외해 주세요.",
+      "days": 7,
+      "publisher": "내 손안에 서울 · 환경",
+      "feedUrl": "https://mediahub.seoul.go.kr/news/rss/05"
+    },
+    {
+      "id": "emerging-tech",
+      "name": "기술이 일상에 닿기까지",
+      "author": "브리핑",
+      "category": "기술",
+      "description": "연구실을 벗어나 현장에서 검증 중인 기술을 따라갑니다. 연결된 글은 영어입니다.",
+      "criteria": "새로운 기술이 연구실 밖에서 실제 사용자를 대상으로 시험된 사례를 찾아 주세요. 적용한 곳, 측정한 결과, 남은 제약을 한국어로 정리해 주세요. 계획 발표와 시제품 전시만 있는 경우는 제외해 주세요.",
+      "days": 7,
+      "publisher": "MIT Technology Review",
+      "feedUrl": "https://www.technologyreview.com/feed/"
+    },
+    {
+      "id": "accessible-design",
+      "name": "모두를 위한 화면 설계",
+      "author": "브리핑",
+      "category": "디자인",
+      "description": "화면 읽기와 큰 글자를 지원하는 제품의 전후 사례를 살펴봅니다.",
+      "criteria": "공공 서비스와 모바일 앱에서 새로 적용한 접근성 개선을 찾아 주세요. 화면 읽기, 큰 글자, 색 대비와 관련해 어떤 불편을 어떻게 줄였는지 한 가지씩 짚어 주세요. 개선 계획만 발표한 사례는 제외해 주세요.",
+      "days": 7
+    },
+    {
+      "id": "open-web",
+      "name": "브라우저가 달라지는 순간",
+      "author": "브리핑",
+      "category": "기술",
+      "description": "브라우저 기능과 열린 웹에 관한 소식을 읽습니다. 연결된 글은 영어입니다.",
+      "criteria": "브라우저 정식 버전에 추가된 기능 중 웹사이트 이용 방식이나 개인정보 설정에 영향을 주는 변화를 한국어로 알려 주세요. 지원하는 기기와 기본 설정 여부를 명시하고 실험판과 소문은 빼 주세요.",
+      "days": 7,
+      "publisher": "The Mozilla Blog",
+      "feedUrl": "https://blog.mozilla.org/en/feed/"
+    },
+    {
+      "id": "night-sky",
+      "name": "이번 주 밤하늘 관측 수첩",
+      "author": "브리핑",
+      "category": "과학",
+      "description": "망원경 없이도 볼 수 있는 천문 현상을 한국 시간으로 확인합니다.",
+      "criteria": "국내 천문대와 공공 연구기관이 새로 안내한 앞으로 일주일간의 천문 현상 중 한국에서 맨눈으로 볼 수 있는 것을 추려 주세요. 한국 시간 기준 관측 시각과 방향, 달빛의 영향을 알려 주세요. 관측 지역이 해외로 한정된 현상은 제외해 주세요.",
+      "days": 7
+    },
+    {
+      "id": "translations",
+      "name": "처음 한국어로 만나는 책",
+      "author": "브리핑",
+      "category": "문화",
+      "description": "이번 주 국내에 정식 출간된 번역서를 소개합니다.",
+      "criteria": "국내 출판사가 최근 발행한 인문·과학 분야 번역서 중 한국어 초역인 책을 찾아 주세요. 원제, 저자, 역자, 처음 다루는 질문을 정리하고 예약 판매, 개정판, 표지만 바꾼 재출간은 제외해 주세요.",
+      "days": 7
+    }
+  ]
+}

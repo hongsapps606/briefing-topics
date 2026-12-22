@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 비공개 문의
+    url: https://hongsapps.com/support/
+    about: 개인 정보가 포함된 문의나 권리 관련 요청은 이 경로로 보내 주세요.

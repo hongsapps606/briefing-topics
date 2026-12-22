@@ -1,0 +1,32 @@
+name: 수정·철회 요청
+description: 잘못된 내용, 구독 불가, 중복 또는 공개 철회를 알립니다.
+title: "[수정·철회] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 글과 계정 이름은 공개됩니다. 개인정보나 권리 관련 증빙은 이곳에 적지 마세요. [비공개 문의](https://hongsapps.com/support/)를 이용해 주세요.
+  - type: input
+    id: topic
+    attributes:
+      label: 주제 이름 또는 ID
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 요청 종류
+      options:
+        - 설명 또는 기준 수정
+        - 구독 주소 오류
+        - 숨김 또는 철회
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 요청 내용
+      description: 공개해도 되는 범위에서 상황을 설명해 주세요.
+    validations:
+      required: true

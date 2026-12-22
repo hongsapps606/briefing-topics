@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="함께 고르는 공개 피드와 나만의 브리핑에 쓸 수 있는 조사 기준을 찾아보세요.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>공동 주제 모음 · 브리핑</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="directory.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32">브리핑</a>
+    <nav aria-label="참여하기">
+      <a href="https://github.com/hongsapps606/briefing-topics">GitHub ↗</a>
+      <a class="ink" href="https://github.com/hongsapps606/briefing-topics/issues/new?template=topic.yml">주제 제안하기</a>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div><h1 id="title">공동 주제 모음</h1>
+      <p>관심 있는 글을 구독하거나, 조사 기준을 고쳐 나만의 브리핑을 만들어 보세요.</p></div>
+      <button class="primary" id="copy-list" type="button" hidden>목록 주소 복사</button>
+    </section>
+    <details class="how">
+      <summary>브리핑 앱에서 쓰는 방법</summary>
+      <p>Android 앱의 <b>탐색 → 공동 주제 둘러보기</b>에서 주제를 확인하고 <b>목록 추가</b>를 누르세요. 0.9에서는 목록 주소를 복사해 <b>탐색 → 목록 관리</b>에 붙여넣으세요.</p>
+      <p>글을 받아보려면 주제를 열고 <b>구독 미리보기 → 구독하기</b>를 선택하세요. 피드가 없는 주제도 <b>내 주제로 가져오기</b>에서 편집하고 저장할 수 있습니다.</p>
+      <p>기준 하나만 쓰려면 아래에서 조사 기준을 복사해 <b>내 주제 → 기준 붙여넣기</b>로 옮기세요. 주제를 저장해도 조사가 시작되지 않습니다.</p>
+      <a class="url" href="catalog.json">https://hongsapps606.github.io/briefing-topics/catalog.json</a>
+    </details>
+    <section aria-label="주제 찾기" hidden id="controls">
+      <div class="searchbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 5 5"/></svg>
+          <input type="search" id="q" aria-label="주제, 작성자, 발행처 검색" placeholder="주제, 작성자, 발행처 검색" autocomplete="off" maxlength="160">
+        </label>
+        <label class="toggle"><input type="checkbox" id="feeds">구독 가능한 주제만</label>
+      </div>
+      <div id="categories" role="group" aria-label="분야"></div>
+    </section>
+    <section aria-label="찾은 주제">
+      <div class="result-head"><strong id="total" role="status"></strong><button id="reset" type="button" hidden>초기화</button></div>
+      <p id="message">목록을 불러오고 있습니다.</p>
+      <noscript><p>자바스크립트를 켜거나 <a href="catalog.json">주제 목록 파일</a>을 열어 보세요.</p></noscript>
+      <div id="results"></div>
+    </section>
+    <dialog id="manual" aria-labelledby="copy-title">
+      <h2 id="copy-title">직접 복사하기</h2>
+      <p>선택한 내용을 복사해 주세요.</p>
+      <textarea aria-label="복사할 내용" readonly rows="6"></textarea>
+      <button type="button" class="ink">닫기</button>
+    </dialog>
+    <div id="status" role="status"></div>
+  </main>
+  <footer class="wrap">
+    <p>공개 피드는 각 발행처가 운영합니다. 조사 기준은 표시된 작성자가 제안하며, 구독하는 글에 적용되지 않습니다.</p>
+    <nav aria-label="도움말">
+      <a href="catalog.json">목록 JSON</a>
+      <a href="https://github.com/hongsapps606/briefing-topics/blob/main/CONTRIBUTING.md">참여 방법</a>
+      <a href="https://github.com/hongsapps606/briefing-topics/issues/new?template=report.yml">수정·철회 요청</a>
+      <a href="https://hongsapps.com/support/">비공개 문의</a>
+    </nav>
+  </footer>
+</body>
+</html>

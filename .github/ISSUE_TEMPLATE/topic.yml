@@ -1,0 +1,73 @@
+name: 새 주제 제안
+description: 다른 사람들과 나누고 싶은 조사 기준을 제안합니다.
+title: "[주제 제안] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        제안은 공개되며 운영자가 검토한 뒤 반영합니다. 조사에 쓴 대화, 실제 주소나 일정, 개인 메모, 비공개 피드는 입력하지 마세요.
+        민감한 문제가 있다면 [고객지원](https://hongsapps.com/support/)으로 알려 주세요.
+  - type: input
+    id: topic
+    attributes:
+      label: 주제 이름
+      placeholder: 주말에 만나는 작은 무대
+      description: 40자 이내로 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 목록에 표시할 작성자 이름
+      description: 공개 가능한 별명을 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: 분야
+      placeholder: 문화
+    validations:
+      required: true
+  - type: input
+    id: intro
+    attributes:
+      label: 한 줄 소개
+      description: 어떤 사람에게 유용한지 140자 이내로 적어 주세요.
+    validations:
+      required: true
+  - type: dropdown
+    id: period
+    attributes:
+      label: 조사 기간
+      options:
+        - 지난 24시간
+        - 지난 7일
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: 조사 기준
+      description: 400자 이내로 포함할 내용, 제외할 내용, 확인할 출처 유형을 설명해 주세요. 링크는 아래에 따로 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: publisher
+    attributes:
+      label: 연결할 피드 발행처
+      description: 조사 기준만 제안한다면 비워 두세요.
+  - type: input
+    id: feed
+    attributes:
+      label: 공개 구독 주소
+      description: 로그인 없이 열리는 HTTPS RSS 2.0, Atom 1.0, JSON Feed 1.1 주소를 적어 주세요.
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: 공개 범위 확인
+      options:
+        - label: 직접 작성했거나 공유 권한이 있는 내용이며, 검토 후 목록에 공개하고 누구나 기준을 복사·수정해 개인 브리핑에 사용할 수 있도록 동의합니다.
+          required: true
+        - label: 개인정보, 비공개 링크, 인증 정보가 없음을 확인했습니다.
+          required: true
